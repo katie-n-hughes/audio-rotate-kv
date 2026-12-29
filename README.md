@@ -1,0 +1,1 @@
+Reads audio pipeline logrotate configs from stdin, runs a dry-run verification, and emits deterministically sorted key=value status pairs.
